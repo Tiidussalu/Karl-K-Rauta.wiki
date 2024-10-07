@@ -2,10 +2,10 @@
 
 The K-rauta.ee website offers customers a wide range of products and services, covering everything from building materials to home furnishings and electronics. Here are some of the main features that customers can do on the site:
 
-Browsing and buying products:
+## Browsing and buying products:
 
-Customers can browse a wide range of categories, including building materials, tools, home and garden products, furniture, electronics, appliances and more.
-Product filtering:
+* Customers can browse a wide range of categories, including building materials, tools, home and garden products, furniture, electronics, appliances and more.
+* Product filtering:
 
 The site offers an in-depth filtering option to find products by price range, brand, features and availability
 
