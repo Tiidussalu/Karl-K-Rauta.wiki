@@ -25,7 +25,7 @@ The K-rauta.ee website offers customers a wide range of products and services, c
 
 * Customers have the possibility to get help from customer service, including information on orders, deliveries and product
 
-## Customer support and assistance:
+## Delivery service: 
 
 * Customers can choose between a delivery service or pick up the products themselves at the nearest K-rauta store. Real-time information on product availability is also available
 
