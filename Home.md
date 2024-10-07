@@ -7,42 +7,40 @@ The K-rauta.ee website offers customers a wide range of products and services, c
 * Customers can browse a wide range of categories, including building materials, tools, home and garden products, furniture, electronics, appliances and more.
 ## Product filtering:
 
-The site offers an in-depth filtering option to find products by price range, brand, features and availability
+* The site offers an in-depth filtering option to find products by price range, brand, features and availability
 
 ## Special offers and discounts:
 
-Customers can view promotions, special offers and seasonal discounts on various products
+* Customers can view promotions, special offers and seasonal discounts on various products
 
 ## Special offers on K-Rauta products:
 
-Customers can add products to their shopping cart, edit cart contents and make online payments(
-K-Rauta
+* Customers can add products to their shopping cart, edit cart contents and make online payments
 
 ## Compare products:
 
-Ability to compare several products at once to choose the best one according to their needs
+* Ability to compare several products at once to choose the best one according to their needs
 
 ## Customer service and support:
 
-Customers have the possibility to get help from customer service, including information on orders, deliveries and product
-K-Rauta
+* Customers have the possibility to get help from customer service, including information on orders, deliveries and product
 
 ## Customer support and assistance:
 
-Customers can choose between a delivery service or pick up the products themselves at the nearest K-rauta store. Real-time information on product availability is also available
+* Customers can choose between a delivery service or pick up the products themselves at the nearest K-rauta store. Real-time information on product availability is also available
 
 ## Installation and maintenance instructions:
 
-You will also find tips and guides on how to install, maintain and use the products
+* You will also find tips and guides on how to install, maintain and use the products
 
 ## How to find out how to install and use the product:
 
-K-rauta offers a range of payment methods, including bank cards and bank links.
+* K-rauta offers a range of payment methods, including bank cards and bank links.
 
-## You can use K-Kraut.co.uk to pay for your purchases:
+## K-rauta newsletter:
 
-You can subscribe to a newsletter to receive information about new products, promotions and news
+* You can subscribe to a newsletter to receive information about new products, promotions and news
 
 ## Create and manage a user account:
 
-Customers have the possibility to create a user account, manage their orders and track their purchase history
+* Customers have the possibility to create a user account, manage their orders and track their purchase history
