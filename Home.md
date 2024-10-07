@@ -13,7 +13,7 @@ The K-rauta.ee website offers customers a wide range of products and services, c
 
 * Customers can view promotions, special offers and seasonal discounts on various products
 
-## Special offers on K-Rauta products:
+## Shopping cart:
 
 * Customers can add products to their shopping cart, edit cart contents and make online payments
 
